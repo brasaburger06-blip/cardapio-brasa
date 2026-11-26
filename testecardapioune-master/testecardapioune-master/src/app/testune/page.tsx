@@ -38,6 +38,30 @@ export default function MenuMain() {
   const navRef = useRef<HTMLElement>(null);
   const [currentPage, setCurrentPage] = useState(0);
 
+  const [showThursdayPromotion, setShowThursdayPromotion] = useState(false);
+
+  useEffect(() => {
+    // Promoção válida somente em 26/11/2026, no horário de Rondônia.
+    const updatePromotion = () => {
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/Porto_Velho",
+        year: "numeric", month: "2-digit", day: "2-digit",
+      }).formatToParts(new Date());
+      const part = (type: string) => parts.find(p => p.type === type)?.value;
+      setShowThursdayPromotion(
+        [part("year"), part("month"), part("day")].join("-") === "2026-11-26"
+      );
+    };
+    updatePromotion();
+    const interval = window.setInterval(updatePromotion, 1000);
+    document.addEventListener("visibilitychange", updatePromotion);
+    return () => {
+      window.clearInterval(interval);
+      document.removeEventListener("visibilitychange", updatePromotion);
+    };
+  }, []);
+
+
 
   /* ================================
      AGRUPA PRODUTOS POR TIPO
@@ -145,6 +169,25 @@ export default function MenuMain() {
           </div>
         </details>
       </header>
+
+
+      {showThursdayPromotion && (
+        <aside aria-label="Promoção de quinta-feira: drink em dobro" className="mx-auto w-full max-w-xl px-4 py-4">
+          <button type="button" onClick={() => {
+            const index = productTypes.indexOf("DRINKS");
+            if (index >= 0) goToSection(index);
+          }} className="block w-full overflow-hidden rounded-2xl bg-black shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-orange-700" aria-label="Ver drinks da promoção">
+            <Image
+              src="/drink-em-dobro-quinta-2026-11-26.png"
+              alt="Quinta-feira: drink em dobro no Brasa Burguer. Caipirinhas, Moscow Mule e Beijo na Boca. Consulte as regras com o garçom."
+              width={1024}
+              height={1792}
+              priority
+              className="mx-auto h-auto max-h-[70vh] w-auto max-w-full object-contain"
+            />
+          </button>
+        </aside>
+      )}
 
       {/* MENU SUPERIOR */}
       <nav ref={navRef} className="sticky top-0 z-50 bg-white border-b shadow-sm p-3 flex gap-2 overflow-x-auto">
