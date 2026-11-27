@@ -797,34 +797,47 @@ export const dataBase = [
     ]
   },
   {
-    "id": "skol-beats",
-    "name": "SKOL BEATS",
+    "id": "skol-beats-red-mix",
+    "name": "SKOL BEATS RED MIX",
+    "imageUrlPry": "/skol-beats-red-mix.webp",
     "categoryTitle": "BEBIDAS",
     "typeMenu": true,
     "variations": [
       {
         "category": "DRINKS PRONTOS",
-        "description": "GT 269 mL",
-        "price": "9,99",
-        "status": false
-      },
+        "description": "Long neck 269 mL.",
+        "price": "10,99",
+        "status": true
+      }
+    ]
+  },
+  {
+    "id": "skol-beats-senses",
+    "name": "SKOL BEATS SENSES",
+    "imageUrlPry": "/skol-beats-senses.webp",
+    "categoryTitle": "BEBIDAS",
+    "typeMenu": true,
+    "variations": [
       {
         "category": "DRINKS PRONTOS",
-        "description": "RED MIX 269 mL",
-        "price": "9,99",
-        "status": false
-      },
+        "description": "Long neck 269 mL.",
+        "price": "10,99",
+        "status": true
+      }
+    ]
+  },
+  {
+    "id": "skol-beats-pink-lemonade",
+    "name": "SKOL BEATS PINK LEMONADE",
+    "imageUrlPry": "/skol-beats-pink-lemonade.webp",
+    "categoryTitle": "BEBIDAS",
+    "typeMenu": true,
+    "variations": [
       {
         "category": "DRINKS PRONTOS",
-        "description": "SENSES 269 mL",
-        "price": "9,99",
-        "status": false
-      },
-      {
-        "category": "DRINKS PRONTOS",
-        "description": "TROPICAL 269 mL",
-        "price": "9,99",
-        "status": false
+        "description": "Long neck 269 mL.",
+        "price": "10,99",
+        "status": true
       }
     ]
   },
