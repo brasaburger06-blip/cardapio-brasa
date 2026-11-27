@@ -18,22 +18,30 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const imageUrl = isPhotoTest
     ? "https://images.pexels.com/photos/18136129/pexels-photo-18136129/free-photo-of-close-up-of-burger.jpeg?auto=compress&dpr=1&h=750&w=1260"
     : illustrativeImage ?? product.imageUrlPry;
+  const isBeverage = product.categoryTitle === "BEBIDAS";
   const isIllustrative = isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
       
       {imageUrl && (
-        <figure className="w-24 flex-shrink-0">
-          <div className="relative w-24 h-24 overflow-hidden rounded-lg">
+        <figure className={isBeverage ? "w-20 flex-shrink-0" : "w-24 flex-shrink-0"}>
+          <div className={isBeverage ? "flex h-20 w-20 items-center justify-center gap-1 overflow-hidden rounded-lg bg-white" : "relative w-24 h-24 overflow-hidden rounded-lg"}>
+            <div className={isBeverage ? "relative h-20 min-w-0 flex-1" : "contents"}>
             <Image
               src={imageUrl}
               alt={isPhotoTest ? "Hambúrguer — imagem ilustrativa" : product.name}
               fill
-              sizes="96px"
+              sizes={isBeverage ? "80px" : "96px"}
               unoptimized={isIllustrative}
-              className="object-cover rounded-lg"
+              className={isBeverage ? "object-contain" : "object-cover rounded-lg"}
             />
+            </div>
+            {isBeverage && product.imageUrl && (
+              <div className="relative h-20 min-w-0 flex-1">
+                <Image src={product.imageUrl} alt={product.name + " — outra opção"} fill sizes="40px" className="object-contain" />
+              </div>
+            )}
           </div>
           {isIllustrative && (
             <figcaption className="mt-1 text-center text-[10px] leading-tight text-gray-500">
