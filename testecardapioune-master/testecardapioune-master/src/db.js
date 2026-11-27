@@ -648,7 +648,7 @@ export const dataBase = [
   },
   {
     "id": "agua-mineral",
-    "name": "ÁGUA MINERAL",
+    "name": "ÁGUA MINERAL LINDÁGUA",
     "categoryTitle": "BEBIDAS",
     "typeMenu": true,
     "variations": [
@@ -658,7 +658,9 @@ export const dataBase = [
         "description": "500 mL — com gás ou sem gás.",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/lindagua-sem-gas.jpg",
+    "imageUrl": "/lindagua-com-gas.jpg"
   },
   {
     "id": "coca-cola",
@@ -696,7 +698,9 @@ export const dataBase = [
         "description": "2 L — comum ou zero.",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-coca-cola.webp",
+    "imageUrl": "/bebida-coca-cola-zero.webp"
   },
   {
     "id": "guarana",
@@ -734,7 +738,8 @@ export const dataBase = [
         "description": "2 L",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-guarana.webp"
   },
   {
     "id": "diversos-refrigerantes",
@@ -754,7 +759,9 @@ export const dataBase = [
         "description": "Sukita — lata",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-pepsi.webp",
+    "imageUrl": "/bebida-sukita.webp"
   },
   {
     "id": "h2o",
@@ -780,7 +787,9 @@ export const dataBase = [
         "description": "1,5 L",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-h2o.webp",
+    "imageUrl": "/bebida-h2o-limoneto.webp"
   },
   {
     "id": "energeticos",
@@ -860,7 +869,8 @@ export const dataBase = [
         "price": "13,99",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-skol.png"
   },
   {
     "id": "brahma",
@@ -882,11 +892,12 @@ export const dataBase = [
       },
       {
         "category": "CERVEJAS",
-        "description": "LONG NECK ZERO",
+        "description": "Long neck zero 355 mL",
         "price": "9,99",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-brahma.webp"
   },
   {
     "id": "original",
@@ -906,7 +917,8 @@ export const dataBase = [
         "price": "15,99",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-original.webp"
   },
   {
     "id": "heineken",
@@ -922,13 +934,13 @@ export const dataBase = [
       },
       {
         "category": "CERVEJAS",
-        "description": "LONG NECK",
+        "description": "Long neck 330 mL",
         "price": "14,99",
         "status": true
       },
       {
         "category": "CERVEJAS",
-        "description": "LONG NECK ZERO",
+        "description": "Long neck zero 330 mL",
         "price": "13,99",
         "status": true
       },
@@ -938,7 +950,8 @@ export const dataBase = [
         "price": "21,99",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-heineken.webp"
   },
   {
     "id": "corona",
@@ -948,11 +961,18 @@ export const dataBase = [
     "variations": [
       {
         "category": "CERVEJAS",
-        "description": "LONG NECK",
+        "description": "Long neck 330 mL",
         "price": "13,99",
         "status": true
+      },
+      {
+        "category": "CERVEJAS",
+        "description": "600 mL",
+        "price": "21,99",
+        "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-corona.webp"
   },
   {
     "id": "spaten",
@@ -962,7 +982,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "CERVEJAS",
-        "description": "LONG NECK",
+        "description": "Long neck 330 mL",
         "price": "8,99",
         "status": true
       },
@@ -972,7 +992,8 @@ export const dataBase = [
         "price": "15,99",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-spaten.webp"
   },
   {
     "id": "stella",
@@ -982,7 +1003,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "CERVEJAS",
-        "description": "LONG NECK",
+        "description": "Long neck 330 mL",
         "price": "11,99",
         "status": true
       },
@@ -992,7 +1013,8 @@ export const dataBase = [
         "price": "17,99",
         "status": true
       }
-    ]
+    ],
+    "imageUrlPry": "/bebida-stella.webp"
   },
   {
     "id": "cdb",
@@ -1002,7 +1024,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "CERVEJAS",
-        "description": "LATA",
+        "description": "Limão e sal.",
         "price": "3,99",
         "status": true
       }
