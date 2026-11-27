@@ -784,6 +784,7 @@ export const dataBase = [
   },
   {
     "id": "energeticos",
+    "imageUrlPry": "/red-bull-tradicional.webp",
     "name": "ENERGÉTICOS",
     "categoryTitle": "BEBIDAS",
     "typeMenu": true,
