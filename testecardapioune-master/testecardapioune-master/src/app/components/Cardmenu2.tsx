@@ -68,7 +68,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
                  
                   {variation.price && <> 
                   <span className="text-sm font-semibold text-gray-700">
-                    {variation.category}
+                    {product.id === "cdb" ? "" : variation.category}
                   </span>
                   <Price priceItem={variation.price} />
 
