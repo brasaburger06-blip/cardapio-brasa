@@ -93,6 +93,37 @@ export default function MenuMain() {
     map[type].push(p);
   });
 
+  map["BEBIDAS"] = [...(map["BEBIDAS"] ?? []), ...[
+  {
+    "id": "caneca-chopp",
+    "name": "CANECA DE CHOPP",
+    "categoryTitle": "BEBIDAS",
+    "typeMenu": false,
+    "imageUrlPry": "/caneca-chopp.jpg",
+    "variations": [
+      {
+        "category": "",
+        "price": "12,00",
+        "status": true
+      }
+    ]
+  },
+  {
+    "id": "caneca-chopp-sujo",
+    "name": "CANECA DE CHOPP SUJO",
+    "categoryTitle": "BEBIDAS",
+    "typeMenu": false,
+    "imageUrlPry": "/caneca-chopp.jpg",
+    "variations": [
+      {
+        "category": "",
+        "price": "15,00",
+        "status": true
+      }
+    ]
+  }
+]];
+
   return map;
 }, [dataBase]);
 
@@ -286,3 +317,4 @@ export default function MenuMain() {
     </div>
   );
 }
+
