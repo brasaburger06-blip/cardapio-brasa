@@ -90,7 +90,7 @@ export default function MenuMain() {
       );
       return;
     }
-    map[type].push(p);
+    map[type].push(p.id === "porcao-steak-frango" ? { ...p, imageUrlPry: "/steak-frango.png" } : p);
   });
 
   map["BEBIDAS"] = [...(map["BEBIDAS"] ?? []), ...[
