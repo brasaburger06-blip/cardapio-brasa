@@ -11,9 +11,10 @@ import {
 type ProductProps = {
   product: ProductType;
   illustrativeImage?: string;
+  hideIllustrativeLabel?: boolean;
 };
 
-export default function CardMenu2({ product, illustrativeImage }: ProductProps) {
+export default function CardMenu2({ product, illustrativeImage, hideIllustrativeLabel }: ProductProps) {
   const isPhotoTest = product.id === "lanche-brasa-burguer" && product.categoryTitle === "LANCHES";
   const imageUrl = isPhotoTest
     ? "https://images.pexels.com/photos/18136129/pexels-photo-18136129/free-photo-of-close-up-of-burger.jpeg?auto=compress&dpr=1&h=750&w=1260"
@@ -43,7 +44,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
               </div>
             )}
           </div>
-          {isIllustrative && (
+          {isIllustrative && !hideIllustrativeLabel && (
             <figcaption className="mt-1 text-center text-[10px] leading-tight text-gray-500">
               Imagem ilustrativa
             </figcaption>
@@ -98,3 +99,4 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
