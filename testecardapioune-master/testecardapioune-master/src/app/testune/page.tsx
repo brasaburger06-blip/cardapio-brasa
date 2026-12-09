@@ -124,6 +124,12 @@ export default function MenuMain() {
   }
 ]];
 
+  const bebidas = map["BEBIDAS"] ?? [];
+  const isChopp = (p: ProductType) => ["caneca-chopp", "caneca-chopp-sujo"].includes(p.id);
+  const isBeer = (p: ProductType) => p.variations.some(v => v.category === "CERVEJAS" || v.category === "DRINKS PRONTOS");
+  map["BEBIDAS"] = bebidas.filter(p => !isChopp(p) && !isBeer(p));
+  map["CERVEJAS"] = bebidas.filter(isBeer);
+  map["CHOPP"] = bebidas.filter(isChopp);
   return map;
 }, [dataBase]);
 
@@ -140,7 +146,9 @@ export default function MenuMain() {
         return { type, minId };
       })
       .sort((a, b) => a.minId - b.minId)
-      .map((i) => i.type);
+      .map((i) => i.type)
+      .filter(type => !["CERVEJAS", "CHOPP"].includes(type))
+      .flatMap(type => type === "BEBIDAS" ? [type, "CERVEJAS", "CHOPP"] : [type]);
   }, [productsByType]);
 
   useEffect(() => {
