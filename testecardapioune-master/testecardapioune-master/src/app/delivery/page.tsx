@@ -49,7 +49,15 @@ export default function MenuMain() {
     const type = extractProductType(p.categoryTitle);
 
     if (!map[type]) map[type] = [];
-    map[type].push({ ...p, variations });
+    const product = { ...p, variations };
+    if (p.id === "pizza-calabresa") {
+      map[type].push(
+        { ...product, variations: variations.map(v => ({ ...v, description: "Muçarela e calabresa." })) },
+        { ...product, id: "pizza-calabresa-com-cebola", name: "PIZZA DE CALABRESA COM CEBOLA", variations: variations.map(v => ({ ...v, description: "Muçarela, calabresa e cebola." })) },
+      );
+      return;
+    }
+    map[type].push(p.id === "porcao-steak-frango" ? { ...product, imageUrlPry: "/steak-frango.png" } : p.id === "porcao-file-tambaqui" ? { ...product, imageUrlPry: "/file-tambaqui.png" } : p.id === "porcao-toresmo" ? { ...product, imageUrlPry: "/torresmo.png" } : p.id === "porcao-picanha-tiras" ? { ...product, imageUrlPry: "/picanha.png" } : product);
   });
 
   return map;
@@ -60,15 +68,15 @@ export default function MenuMain() {
      TIPOS ORDENADOS PELO MENOR ID
   ================================ */
   const productTypes = useMemo(() => {
-    return Object.keys(productsByType)
-      .map((type) => {
-        const minId = Math.min(
-          ...productsByType[type].map((p) => Number(p.id) || 0)
-        );
-        return { type, minId };
-      })
-      .sort((a, b) => a.minId - b.minId)
-      .map((i) => i.type);
+    const order = [
+      "LANCHES", "COMBOS DE LANCHES", "PIZZAS", "PORÇÕES",
+      "COMBOS DE PORÇÕES", "À LA CARTE", "CHOPP", "CERVEJAS",
+      "DRINKS", "BEBIDAS", "SUCOS", "TERERÉ",
+    ];
+    return [
+      ...order.filter(type => productsByType[type]?.length),
+      ...Object.keys(productsByType).filter(type => !order.includes(type)),
+    ];
   }, [productsByType]);
 
   useEffect(() => {
@@ -175,7 +183,16 @@ export default function MenuMain() {
              
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {productsByType[type].map((product) => (
-                  <CardMenu2 key={product.id} product={product} />
+                  <CardMenu2
+                    key={product.id}
+                    product={product}
+                    hideIllustrativeLabel={product.id === "porcao-batata-frita"}
+                    illustrativeImage={product.id === "porcao-batata-frita" ? "https://www.papaleon.co.il/images/menu/chips.jpg" : product.categoryTitle === "SUCOS" ? "https://www.cardapiodigital.net/bododromo/gallery/cardapio/197_Bebidas.jpg" : product.id === "pizza-4-queijos" ? "https://www.primeiramesa.com.br/storage/restaurants/4643/gallery/cfe87d4ea7960b9e489d964d7fc8ec62.webp" : ["pizza-calabresa", "pizza-calabresa-com-cebola"].includes(product.id)
+                      ? "https://compraremcolinas.com/pictures/listing-full/1/25.03.29.20.00-1743289240.1172-3158060.jpg"
+                      : product.id === "pizza-mista"
+                        ? "https://img0.didiglobal.com/static/soda_public/img_7478119b0c2d540133f7647e26b21f38.jpeg"
+                        : undefined}
+                  />
                 ))}
               </div>
             </div>
@@ -187,6 +204,7 @@ export default function MenuMain() {
     </div>
   );
 }
+
 
 
 
