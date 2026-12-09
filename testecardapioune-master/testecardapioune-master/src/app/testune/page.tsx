@@ -138,17 +138,15 @@ export default function MenuMain() {
      TIPOS ORDENADOS PELO MENOR ID
   ================================ */
   const productTypes = useMemo(() => {
-    return Object.keys(productsByType)
-      .map((type) => {
-        const minId = Math.min(
-          ...productsByType[type].map((p) => Number(p.id) || 0)
-        );
-        return { type, minId };
-      })
-      .sort((a, b) => a.minId - b.minId)
-      .map((i) => i.type)
-      .filter(type => !["CERVEJAS", "CHOPP"].includes(type))
-      .flatMap(type => type === "BEBIDAS" ? [type, "CERVEJAS", "CHOPP"] : [type]);
+    const order = [
+      "LANCHES", "COMBOS DE LANCHES", "PIZZAS", "PORÇÕES",
+      "COMBOS DE PORÇÕES", "À LA CARTE", "CHOPP", "CERVEJAS",
+      "DRINKS", "BEBIDAS", "SUCOS", "TERERÉ",
+    ];
+    return [
+      ...order.filter(type => productsByType[type]?.length),
+      ...Object.keys(productsByType).filter(type => !order.includes(type)),
+    ];
   }, [productsByType]);
 
   useEffect(() => {
@@ -326,5 +324,6 @@ export default function MenuMain() {
     </div>
   );
 }
+
 
 
