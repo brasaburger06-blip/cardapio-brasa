@@ -20,7 +20,10 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isDefumado = product.name === "BRASA DEFUMADO";
   const isBatata = product.id === "porcao-batata-frita";
   const isBatataCheddar = product.name === "BATATA COM BACON E CHEDDAR";
-  const imageUrl = isBatataCheddar
+  const isQueijoCrocante = product.name === "BRASA QUEIJO CROCANTE";
+  const imageUrl = isQueijoCrocante
+    ? "/brasa-queijo-crocante.png"
+    : isBatataCheddar
     ? "/batata-cheddar-bacon-real.png"
     : isBatata
     ? "/batata-real.png"
@@ -106,6 +109,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
