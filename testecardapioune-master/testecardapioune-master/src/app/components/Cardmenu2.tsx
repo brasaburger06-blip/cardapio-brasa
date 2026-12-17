@@ -17,13 +17,16 @@ type ProductProps = {
 export default function CardMenu2({ product, illustrativeImage }: ProductProps) {
   const isPhotoTest = product.name === "BRASA BURGUER";
   const isCostela = product.name === "BRASA COSTELA";
-  const imageUrl = isCostela
+  const isDefumado = product.name === "BRASA DEFUMADO";
+  const imageUrl = isDefumado
+    ? "https://static.wixstatic.com/media/fe8270_8a41689b0c2e4d34a8c632e7a7079532~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/A7407297-Enhanced-NR%20copy.png"
+    : isCostela
     ? "https://www.emborg.com/app/uploads/2023/06/1200x900px_114155_Emborg_Natural_Red_Cheddar_Mobile_Serving.png"
     : isPhotoTest
     ? "https://storage.googleapis.com/takeapp/media/clzfjh9zl00050cl94af04xa8.jpeg"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
-  const isIllustrative = isCostela || isPhotoTest || Boolean(illustrativeImage);
+  const isIllustrative = isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
@@ -97,6 +100,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
