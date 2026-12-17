@@ -24,7 +24,10 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isOnion = product.name === "BRASA ONION";
   const isKids = product.name === "BRASA KIDS";
   const isFrangoCatupiry = product.id === "pizza-frango-catupiry";
-  const imageUrl = isFrangoCatupiry
+  const isEstrogonofeCarne = product.id === "pizza-estrogonofe-carne";
+  const imageUrl = isEstrogonofeCarne
+    ? "/pizza-estrogonofe-carne.png"
+    : isFrangoCatupiry
     ? "https://antobella.com.br/assets/pizza-frango-catupiry-RlLuov4T.jpg"
     : isKids
     ? "https://s3.us-west-2.amazonaws.com/whatsmenu/production/puxadinhoburguer/products/1161723/puxadinhoburguereu7mxr7qdts4hdywebp"
@@ -118,6 +121,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
