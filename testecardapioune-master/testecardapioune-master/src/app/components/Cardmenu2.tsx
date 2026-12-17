@@ -14,7 +14,7 @@ type ProductProps = {
   hideIllustrativeLabel?: boolean;
 };
 
-export default function CardMenu2({ product, illustrativeImage, hideIllustrativeLabel }: ProductProps) {
+export default function CardMenu2({ product, illustrativeImage }: ProductProps) {
   const isPhotoTest = product.id === "lanche-brasa-burguer" && product.categoryTitle === "LANCHES";
   const imageUrl = isPhotoTest
     ? "https://images.pexels.com/photos/18136129/pexels-photo-18136129/free-photo-of-close-up-of-burger.jpeg?auto=compress&dpr=1&h=750&w=1260"
@@ -31,7 +31,7 @@ export default function CardMenu2({ product, illustrativeImage, hideIllustrative
             <div className={isBeverage ? "relative h-20 min-w-0 flex-1" : "contents"}>
             <Image
               src={imageUrl}
-              alt={isPhotoTest ? "Hambúrguer — imagem ilustrativa" : product.name}
+              alt={product.name}
               fill
               sizes={isBeverage ? "80px" : "96px"}
               unoptimized={isIllustrative}
@@ -44,11 +44,6 @@ export default function CardMenu2({ product, illustrativeImage, hideIllustrative
               </div>
             )}
           </div>
-          {isIllustrative && !hideIllustrativeLabel && (
-            <figcaption className="mt-1 text-center text-[10px] leading-tight text-gray-500">
-              Imagem ilustrativa
-            </figcaption>
-          )}
         </figure>
       )}
 
@@ -99,4 +94,5 @@ export default function CardMenu2({ product, illustrativeImage, hideIllustrative
     </Card>
   );
 }
+
 
