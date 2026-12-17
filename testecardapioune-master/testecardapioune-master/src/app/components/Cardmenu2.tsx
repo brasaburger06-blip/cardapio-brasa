@@ -16,11 +16,14 @@ type ProductProps = {
 
 export default function CardMenu2({ product, illustrativeImage }: ProductProps) {
   const isPhotoTest = product.id === "lanche-brasa-burguer" && product.categoryTitle === "LANCHES";
-  const imageUrl = isPhotoTest
+  const isCostela = product.name === "BRASA COSTELA";
+  const imageUrl = isCostela
+    ? "https://www.emborg.com/app/uploads/2023/06/1200x900px_114155_Emborg_Natural_Red_Cheddar_Mobile_Serving.png"
+    : isPhotoTest
     ? "https://images.pexels.com/photos/18136129/pexels-photo-18136129/free-photo-of-close-up-of-burger.jpeg?auto=compress&dpr=1&h=750&w=1260"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
-  const isIllustrative = isPhotoTest || Boolean(illustrativeImage);
+  const isIllustrative = isCostela || isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
@@ -94,5 +97,6 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
