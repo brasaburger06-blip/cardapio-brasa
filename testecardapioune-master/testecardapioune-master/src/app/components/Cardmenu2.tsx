@@ -15,12 +15,12 @@ type ProductProps = {
 };
 
 export default function CardMenu2({ product, illustrativeImage }: ProductProps) {
-  const isPhotoTest = product.id === "lanche-brasa-burguer" && product.categoryTitle === "LANCHES";
+  const isPhotoTest = product.name === "BRASA BURGUER";
   const isCostela = product.name === "BRASA COSTELA";
   const imageUrl = isCostela
     ? "https://www.emborg.com/app/uploads/2023/06/1200x900px_114155_Emborg_Natural_Red_Cheddar_Mobile_Serving.png"
     : isPhotoTest
-    ? "https://images.pexels.com/photos/18136129/pexels-photo-18136129/free-photo-of-close-up-of-burger.jpeg?auto=compress&dpr=1&h=750&w=1260"
+    ? "https://storage.googleapis.com/takeapp/media/clzfjh9zl00050cl94af04xa8.jpeg"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
   const isIllustrative = isCostela || isPhotoTest || Boolean(illustrativeImage);
@@ -97,6 +97,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
