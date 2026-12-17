@@ -27,7 +27,10 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isEstrogonofeCarne = product.id === "pizza-estrogonofe-carne";
   const isEstrogonofeFrango = product.id === "pizza-estrogonofe-frango";
   const isPizzaBacon = product.id === "pizza-bacon";
-  const imageUrl = isPizzaBacon
+  const isDelCapo = product.id === "pizza-del-capo";
+  const imageUrl = isDelCapo
+    ? "https://edburgpizzaria.lojazap.com/_core/_uploads/2023/07/1433270723fbibgca49c.webp"
+    : isPizzaBacon
     ? "https://tb-static.uber.com/prod/image-proc/processed_images/64d61afb48a0fa1d3117b1c70630fff9/58f691da9eaef86b0b51f9b2c483fe63.jpeg"
     : isEstrogonofeFrango
     ? "https://alloydeliveryimages.s3.sa-east-1.amazonaws.com/item_images/12100/667b7e0bb4ea4r9914.webp"
@@ -53,7 +56,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     ? "https://storage.googleapis.com/takeapp/media/clzfjh9zl00050cl94af04xa8.jpeg"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
-  const isIllustrative = isPizzaBacon || isEstrogonofeFrango || isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
+  const isIllustrative = isDelCapo || isPizzaBacon || isEstrogonofeFrango || isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
@@ -127,6 +130,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
