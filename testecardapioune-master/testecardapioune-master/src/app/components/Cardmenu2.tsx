@@ -18,7 +18,10 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isPhotoTest = product.name === "BRASA BURGUER";
   const isCostela = product.name === "BRASA COSTELA";
   const isDefumado = product.name === "BRASA DEFUMADO";
-  const imageUrl = isDefumado
+  const isBatata = product.id === "porcao-batata-frita";
+  const imageUrl = isBatata
+    ? "/batata-real.png"
+    : isDefumado
     ? "https://static.wixstatic.com/media/fe8270_8a41689b0c2e4d34a8c632e7a7079532~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/A7407297-Enhanced-NR%20copy.png"
     : isCostela
     ? "https://www.emborg.com/app/uploads/2023/06/1200x900px_114155_Emborg_Natural_Red_Cheddar_Mobile_Serving.png"
@@ -100,6 +103,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
