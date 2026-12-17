@@ -29,7 +29,10 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isPizzaBacon = product.id === "pizza-bacon";
   const isDelCapo = product.id === "pizza-del-capo";
   const isPortuguesa = product.id === "112" && product.categoryTitle === "PIZZAS";
-  const imageUrl = isPortuguesa
+  const isPizzaBanana = product.id === "pizza-banana";
+  const imageUrl = isPizzaBanana
+    ? "https://pizzabrasil.comprageral.com/_core/_uploads/2021/03/0036260321cj7j602baj.jpg"
+    : isPortuguesa
     ? "https://static.wixstatic.com/media/c236a1_0bb0173308054c258d9cdac93c49eb2e~mv2.jpg"
     : isDelCapo
     ? "https://edburgpizzaria.lojazap.com/_core/_uploads/2023/07/1433270723fbibgca49c.webp"
@@ -59,7 +62,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     ? "https://storage.googleapis.com/takeapp/media/clzfjh9zl00050cl94af04xa8.jpeg"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
-  const isIllustrative = isPortuguesa || isDelCapo || isPizzaBacon || isEstrogonofeFrango || isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
+  const isIllustrative = isPizzaBanana || isPortuguesa || isDelCapo || isPizzaBacon || isEstrogonofeFrango || isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
@@ -133,6 +136,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
