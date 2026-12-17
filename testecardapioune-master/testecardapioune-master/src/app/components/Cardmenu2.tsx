@@ -25,7 +25,10 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isKids = product.name === "BRASA KIDS";
   const isFrangoCatupiry = product.id === "pizza-frango-catupiry";
   const isEstrogonofeCarne = product.id === "pizza-estrogonofe-carne";
-  const imageUrl = isEstrogonofeCarne
+  const isEstrogonofeFrango = product.id === "pizza-estrogonofe-frango";
+  const imageUrl = isEstrogonofeFrango
+    ? "https://alloydeliveryimages.s3.sa-east-1.amazonaws.com/item_images/12100/667b7e0bb4ea4r9914.webp"
+    : isEstrogonofeCarne
     ? "/pizza-estrogonofe-carne.png"
     : isFrangoCatupiry
     ? "https://antobella.com.br/assets/pizza-frango-catupiry-RlLuov4T.jpg"
@@ -47,7 +50,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     ? "https://storage.googleapis.com/takeapp/media/clzfjh9zl00050cl94af04xa8.jpeg"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
-  const isIllustrative = isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
+  const isIllustrative = isEstrogonofeFrango || isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
@@ -121,6 +124,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
