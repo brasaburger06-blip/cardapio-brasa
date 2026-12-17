@@ -122,10 +122,34 @@ export default function MenuMain() {
       }
     ]
   }
+, {
+  "id": "torre-chopp",
+  "name": "TORRE DE CHOPP",
+  "categoryTitle": "BEBIDAS",
+  "typeMenu": false,
+  "imageUrlPry": "/torre-chopp.png",
+  "variations": [
+    {
+      "category": "1 litro",
+      "price": "44,99",
+      "status": true
+    },
+    {
+      "category": "2 litros",
+      "price": "87,99",
+      "status": true
+    },
+    {
+      "category": "3 litros",
+      "price": "124,99",
+      "status": true
+    }
+  ]
+}
 ]];
 
   const bebidas = map["BEBIDAS"] ?? [];
-  const isChopp = (p: ProductType) => ["caneca-chopp", "caneca-chopp-sujo"].includes(p.id);
+  const isChopp = (p: ProductType) => ["caneca-chopp", "caneca-chopp-sujo", "torre-chopp"].includes(p.id);
   const isBeer = (p: ProductType) => p.variations.some(v => v.category === "CERVEJAS" || v.category === "DRINKS PRONTOS");
   map["BEBIDAS"] = bebidas.filter(p => !isChopp(p) && !isBeer(p));
   map["CERVEJAS"] = bebidas.filter(isBeer);
@@ -324,6 +348,7 @@ export default function MenuMain() {
     </div>
   );
 }
+
 
 
 
