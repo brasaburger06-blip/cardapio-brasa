@@ -22,7 +22,10 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isBatataCheddar = product.name === "BATATA COM BACON E CHEDDAR";
   const isQueijoCrocante = product.name === "BRASA QUEIJO CROCANTE";
   const isOnion = product.name === "BRASA ONION";
-  const imageUrl = isOnion
+  const isKids = product.name === "BRASA KIDS";
+  const imageUrl = isKids
+    ? "https://s3.us-west-2.amazonaws.com/whatsmenu/production/puxadinhoburguer/products/1161723/puxadinhoburguereu7mxr7qdts4hdywebp"
+    : isOnion
     ? "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/716e20199811443.6657c0018af7c.jpg"
     : isQueijoCrocante
     ? "/brasa-queijo-crocante.png"
@@ -38,7 +41,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     ? "https://storage.googleapis.com/takeapp/media/clzfjh9zl00050cl94af04xa8.jpeg"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
-  const isIllustrative = isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
+  const isIllustrative = isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
@@ -112,6 +115,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     </Card>
   );
 }
+
 
 
 
