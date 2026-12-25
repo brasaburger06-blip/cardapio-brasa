@@ -161,7 +161,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "LANCHES",
-        "price": "27,99",
+        "price": "32,99",
         "description": "Pão selado, hambúrguer artesanal de costela, mussarela, cheddar, molho especial, cebola caramelizada, picles, alface e tomate.",
         "status": true
       }
@@ -175,7 +175,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "LANCHES",
-        "price": "29,99",
+        "price": "34,99",
         "description": "Pão selado, hambúrguer artesanal, mussarela, ovo, bacon, molho especial, cebola caramelizada, alface e tomate.",
         "status": true
       }
@@ -189,7 +189,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "LANCHES",
-        "price": "31,99",
+        "price": "36,99",
         "description": "Pão selado, hambúrguer artesanal defumado, mussarela, cheddar, bacon, molho especial, cebola caramelizada, picles, alface e tomate.",
         "status": true
       }
@@ -203,7 +203,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "LANCHES",
-        "price": "37,99",
+        "price": "43,99",
         "description": "Pão selado, maionese, hambúrguer, queijo empanado crocante, molho especial e cheddar.",
         "status": true
       }
@@ -217,7 +217,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "LANCHES",
-        "price": "19,99",
+        "price": "27,99",
         "description": "Pão selado, hambúrguer, mussarela, molho especial e anéis de cebola.",
         "status": true
       }
@@ -231,7 +231,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "LANCHES",
-        "price": "21,99",
+        "price": "25,99",
         "description": "Minipão, hambúrguer de 100 g, mussarela, molho especial.",
         "status": true
       }
@@ -245,7 +245,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE LANCHES",
-        "price": "39,99",
+        "price": "46,99",
         "description": "Pão selado, hambúrguer artesanal de costela, mussarela, cheddar, molho especial, cebola caramelizada, picles, alface e tomate. Acompanha batata combo e refrigerante em lata.",
         "status": true
       }
@@ -259,7 +259,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE LANCHES",
-        "price": "41,99",
+        "price": "48,99",
         "description": "Pão selado, hambúrguer artesanal, mussarela, ovo, bacon, molho especial, cebola caramelizada, alface e tomate. Acompanha batata combo e refrigerante em lata.",
         "status": true
       }
@@ -273,8 +273,22 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE LANCHES",
-        "price": "42,99",
+        "price": "49,99",
         "description": "Pão selado, hambúrguer artesanal defumado, mussarela, cheddar, bacon, molho especial, cebola caramelizada, picles, alface e tomate. Acompanha batata combo e refrigerante em lata.",
+        "status": true
+      }
+    ]
+  },
+  {
+    "id": "combo-brasa-queijo-crocante",
+    "name": "BRASA QUEIJO CROCANTE",
+    "categoryTitle": "COMBOS DE LANCHES",
+    "typeMenu": true,
+    "variations": [
+      {
+        "category": "COMBOS DE LANCHES",
+        "price": "57,99",
+        "description": "Pão selado, maionese, hambúrguer, queijo empanado crocante, molho especial e cheddar. Acompanha batata combo e refrigerante em lata.",
         "status": true
       }
     ]
@@ -287,7 +301,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE LANCHES",
-        "price": "29,99",
+        "price": "41,99",
         "description": "Pão selado, hambúrguer artesanal, mussarela, molho especial e anéis de cebola. Acompanha batata combo e refrigerante em lata.",
         "status": true
       }
@@ -301,7 +315,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE LANCHES",
-        "price": "31,99",
+        "price": "39,99",
         "description": "Minipão, hambúrguer de 100 g, mussarela, molho especial. Acompanha batata combo e refrigerante em lata.",
         "status": true
       }
