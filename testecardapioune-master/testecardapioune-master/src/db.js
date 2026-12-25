@@ -329,12 +329,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "34,99",
+        "price": "55,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "27,99",
+        "price": "30,99",
         "status": true
       }
     ]
@@ -347,12 +347,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "46,99",
+        "price": "68,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "31,99",
+        "price": "40,99",
         "status": true
       }
     ]
@@ -365,12 +365,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "33,99",
+        "price": "47,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "23,99",
+        "price": "26,99",
         "status": true
       }
     ]
@@ -383,12 +383,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "27,99",
+        "price": "41,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "20,99",
+        "price": "23,99",
         "status": true
       }
     ]
@@ -401,13 +401,13 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "24,99",
+        "price": "37,99",
         "status": true,
         "description": "Pele suína."
       },
       {
         "category": "MEIA",
-        "price": "18,99",
+        "price": "20,99",
         "status": true,
         "description": "Pele suína."
       }
@@ -421,14 +421,14 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "59,99",
+        "price": "89,99",
         "description": "Queijo muçarela, queijo prato, azeitona, tomate, picles, palmito, ovo de codorna e salame.",
         "status": true
       },
       {
         "category": "MEIA",
         "description": "Queijo muçarela, queijo prato, azeitona, tomate, picles, palmito, ovo de codorna e salame.",
-        "price": "44,99",
+        "price": "49,99",
         "status": true
       }
     ]
@@ -441,12 +441,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "89,99",
+        "price": "119,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "59,99",
+        "price": "65,99",
         "status": true
       }
     ]
@@ -459,12 +459,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "79,99",
+        "price": "89,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "44,99",
+        "price": "49,99",
         "status": true
       }
     ]
@@ -477,12 +477,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "49,99",
+        "price": "65,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "32,99",
+        "price": "36,99",
         "status": true
       }
     ]
@@ -495,12 +495,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "33,99",
+        "price": "49,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "24,99",
+        "price": "27,99",
         "status": true
       }
     ]
@@ -513,13 +513,13 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "37,99",
+        "price": "53,99",
         "status": true,
         "description": "Tekitos."
       },
       {
         "category": "MEIA",
-        "price": "26,99",
+        "price": "29,99",
         "status": true,
         "description": "Tekitos."
       }
@@ -533,12 +533,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "59,99",
+        "price": "79,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "39,99",
+        "price": "43,99",
         "status": true
       }
     ]
@@ -551,12 +551,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "54,99",
+        "price": "75,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "37,99",
+        "price": "41,99",
         "status": true
       }
     ]
@@ -569,12 +569,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "53,99",
+        "price": "77,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "38,99",
+        "price": "42,99",
         "status": true
       }
     ]
@@ -587,12 +587,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "31,99",
+        "price": "17,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "8,99",
+        "price": "9,99",
         "status": true
       }
     ]
@@ -605,12 +605,12 @@ export const dataBase = [
     "variations": [
       {
         "category": "INTEIRA",
-        "price": "39,99",
+        "price": "19,99",
         "status": true
       },
       {
         "category": "MEIA",
-        "price": "9,99",
+        "price": "10,99",
         "status": true
       }
     ]
@@ -628,7 +628,7 @@ export const dataBase = [
       },
       {
         "category": "MEIA",
-        "price": "9,99",
+        "price": "10,99",
         "status": true
       }
     ]
@@ -1386,7 +1386,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE PORÇÕES",
-        "price": "67,99",
+        "price": "69,99",
         "description": "Tulipa de frango, calabresa e torresmo.",
         "status": true
       }
@@ -1400,7 +1400,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE PORÇÕES",
-        "price": "54,99",
+        "price": "59,99",
         "description": "Filé de frango e tulipa de frango.",
         "status": true
       }
@@ -1414,7 +1414,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE PORÇÕES",
-        "price": "92,99",
+        "price": "109,99",
         "description": "Batata, calabresa, mandioca e filé de frango.",
         "status": true
       }
@@ -1428,7 +1428,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE PORÇÕES",
-        "price": "76,99",
+        "price": "84,99",
         "description": "Batata com bacon e cheddar, calabresa e mandioca.",
         "status": true
       }
@@ -1442,7 +1442,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE PORÇÕES",
-        "price": "89,99",
+        "price": "96,99",
         "description": "Filé acebolado com batata e mandioca.",
         "status": true
       }
@@ -1456,7 +1456,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "COMBOS DE PORÇÕES",
-        "price": "97,99",
+        "price": "111,99",
         "description": "Picanha com batata e mandioca.",
         "status": true
       }
