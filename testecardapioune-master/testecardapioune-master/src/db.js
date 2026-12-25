@@ -1330,7 +1330,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "À LA CARTE",
-        "price": "129,99",
+        "price": "152,99",
         "description": "Picanha em tiras na chapa, batata, mandioca, arroz, feijão tropeiro e salada.",
         "status": true
       }
@@ -1344,7 +1344,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "À LA CARTE",
-        "price": "178,99",
+        "price": "198,99",
         "description": "Picanha em tiras na chapa, batata, mandioca, arroz, feijão tropeiro e salada.",
         "status": true
       }
@@ -1358,7 +1358,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "À LA CARTE",
-        "price": "124,99",
+        "price": "136,99",
         "description": "Filé acebolado na chapa, batata, mandioca, arroz, feijão tropeiro e salada.",
         "status": true
       }
@@ -1372,7 +1372,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "À LA CARTE",
-        "price": "167,99",
+        "price": "176,99",
         "description": "Filé acebolado na chapa, batata, mandioca, arroz, feijão tropeiro e salada.",
         "status": true
       }
