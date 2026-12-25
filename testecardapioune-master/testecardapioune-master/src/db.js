@@ -641,7 +641,7 @@ export const dataBase = [
     "variations": [
       {
         "category": "PRATO EXECUTIVO",
-        "price": "35,99",
+        "price": "39,99",
         "description": "Arroz, feijão tropeiro, salada de alface e tomate, bife à parmegiana de carne ou frango e batata frita.",
         "status": true
       }
@@ -656,7 +656,7 @@ export const dataBase = [
       {
         "category": "CALDO",
         "price": "25,00",
-        "status": true
+        "status": false
       }
     ]
   },
