@@ -18,6 +18,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isPhotoTest = product.name === "BRASA BURGUER";
   const isCostela = product.name === "BRASA COSTELA";
   const isDefumado = product.name === "BRASA DEFUMADO";
+  const isCalabresa = product.id === "porcao-calabresa";
   const isBatata = product.id === "porcao-batata-frita";
   const isBatataCheddar = product.name === "BATATA COM BACON E CHEDDAR";
   const isQueijoCrocante = product.name === "BRASA QUEIJO CROCANTE";
@@ -30,7 +31,9 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
   const isDelCapo = product.id === "pizza-del-capo";
   const isPortuguesa = product.id === "112" && product.categoryTitle === "PIZZAS";
   const isPizzaBanana = product.id === "pizza-banana";
-  const imageUrl = isPizzaBanana
+  const imageUrl = isCalabresa
+    ? "https://static.itdg.com.br/images/640-auto/6747357e8b20df03e3b1920eaf8d29e1/linguica-calabresa-acebolada.jpg"
+    : isPizzaBanana
     ? "https://pizzabrasil.comprageral.com/_core/_uploads/2021/03/0036260321cj7j602baj.jpg"
     : isPortuguesa
     ? "https://static.wixstatic.com/media/c236a1_0bb0173308054c258d9cdac93c49eb2e~mv2.jpg"
@@ -62,7 +65,7 @@ export default function CardMenu2({ product, illustrativeImage }: ProductProps) 
     ? "https://storage.googleapis.com/takeapp/media/clzfjh9zl00050cl94af04xa8.jpeg"
     : illustrativeImage ?? product.imageUrlPry;
   const isBeverage = product.categoryTitle === "BEBIDAS";
-  const isIllustrative = isPizzaBanana || isPortuguesa || isDelCapo || isPizzaBacon || isEstrogonofeFrango || isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
+  const isIllustrative = isCalabresa || isPizzaBanana || isPortuguesa || isDelCapo || isPizzaBacon || isEstrogonofeFrango || isFrangoCatupiry || isKids || isOnion || isDefumado || isCostela || isPhotoTest || Boolean(illustrativeImage);
 
   return (
     <Card className="flex flex-row items-center gap-4 w-full max-w-md m-auto border-r-6 border-gray-800 border-t-0 border-l-0 rounded-r-lg shadow-md p-2 transition-transform hover:scale-105">
