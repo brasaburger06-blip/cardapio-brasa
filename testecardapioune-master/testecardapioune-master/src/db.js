@@ -1052,19 +1052,19 @@ export const dataBase = [
     "variations": [
       {
         "category": "Suco no copo — 400 mL",
-        "description": "Acerola e laranja.",
+        "description": "Acerola, laranja, cupuaçu e graviola.",
         "price": "10,99",
         "status": true
       },
       {
         "category": "Suco na jarra — 750 mL",
-        "description": "Acerola e laranja.",
+        "description": "Acerola, laranja, cupuaçu e graviola.",
         "price": "19,99",
         "status": true
       },
       {
         "category": "Suco na jarra — 1 L",
-        "description": "Acerola e laranja.",
+        "description": "Acerola, laranja, cupuaçu e graviola.",
         "price": "24,99",
         "status": true
       }
