@@ -1052,19 +1052,19 @@ export const dataBase = [
     "variations": [
       {
         "category": "Suco no copo — 400 mL",
-        "description": "Abacaxi, abacaxi com hortelã, acerola, laranja e maracujá.",
+        "description": "Acerola e laranja.",
         "price": "10,99",
         "status": true
       },
       {
         "category": "Suco na jarra — 750 mL",
-        "description": "Abacaxi, abacaxi com hortelã, acerola, laranja e maracujá.",
+        "description": "Acerola e laranja.",
         "price": "19,99",
         "status": true
       },
       {
         "category": "Suco na jarra — 1 L",
-        "description": "Abacaxi, abacaxi com hortelã, acerola, laranja e maracujá.",
+        "description": "Acerola e laranja.",
         "price": "24,99",
         "status": true
       }
